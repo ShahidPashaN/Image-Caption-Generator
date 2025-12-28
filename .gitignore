@@ -1,0 +1,22 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# TensorFlow / Keras model files
+*.h5
+
+# Pickle files
+*.p
+*.pkl
+
+# Jupyter Notebook checkpoints
+*.ipynb_checkpoints
+
+# OS-specific files
+.DS_Store
+Thumbs.db
